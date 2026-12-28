@@ -1,0 +1,13 @@
+{
+  "name": "next-new-thing",
+  "label": "Next New Thing",
+  "description": "Read-only Next New Thing Watch Space: checklist, ideas, repos and videos with one local review action.",
+  "icon": "Sparkles",
+  "version": "0.1.0",
+  "tab": {
+    "path": "/next-new-thing",
+    "position": "after:fleet-capacity"
+  },
+  "entry": "dist/index.js",
+  "api": "plugin_api.py"
+}

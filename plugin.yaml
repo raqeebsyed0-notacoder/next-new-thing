@@ -1,0 +1,9 @@
+name: next-new-thing
+version: 0.1.0
+description: "The Next New Thing Watch — read-only Space dashboard: checklist, ideas, repos and videos from the Muse snapshot, plus a local review action that flips a checklist item's last_reviewed timestamp."
+author: "Euphoria"
+provides_tools:
+  - nnn_review
+provides_hooks: []
+allowed_profiles: [default]
+requires_hermes: ">=0.21"
